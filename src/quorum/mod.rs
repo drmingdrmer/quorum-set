@@ -30,9 +30,15 @@ mod hierarchical_quorum_set_test;
 #[cfg(test)]
 mod joint_test;
 #[cfg(test)]
+mod quorum_bridge_prop_test;
+#[cfg(test)]
 mod quorum_bridge_test;
 #[cfg(test)]
+mod quorum_intersection_prop_test;
+#[cfg(test)]
 mod quorum_intersection_test;
+#[cfg(test)]
+mod quorum_set_prop_test;
 #[cfg(test)]
 mod quorum_set_test;
 #[cfg(test)]
