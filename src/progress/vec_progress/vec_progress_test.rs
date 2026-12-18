@@ -16,14 +16,14 @@ const LCG_A: u64 = 6364136223846793005;
 const LCG_C: u64 = 1442695040888963407;
 
 #[derive(Clone, Debug, PartialEq, Eq)]
-struct IdValData<ID, Val, Data> {
+pub(super) struct IdValData<ID, Val, Data> {
     id: ID,
     val: Val,
     data: Data,
 }
 
 impl<ID, Val, Data> IdValData<ID, Val, Data> {
-    fn new(id: ID, val: Val, data: Data) -> Self {
+    pub(super) fn new(id: ID, val: Val, data: Data) -> Self {
         Self { id, val, data }
     }
 }

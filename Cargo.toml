@@ -28,6 +28,7 @@ validit = { version = "0.2.6", default-features = false }
 anyhow = { version = "1.0" }
 criterion = { version = "0.8.2" }
 maplit = { version = "1.0.2" }
+proptest = { version = "1", default-features = false, features = ["std"] }
 
 [[bench]]
 name = "is_quorum"

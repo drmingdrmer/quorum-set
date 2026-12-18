@@ -569,4 +569,6 @@ where
 }
 
 #[cfg(test)]
+mod vec_progress_prop_test;
+#[cfg(test)]
 mod vec_progress_test;
